@@ -5,11 +5,12 @@
 #   irm https://raw.githubusercontent.com/<YOUR_USERNAME>/ag-engineer/main/setup.ps1 | iex
 # ==============================================================================
 
-$ErrorActionPreference = "Stop"
+param (
+    [string]$RepoUrl = "https://github.com/QuangHung/ag-engineer.git",
+    [string]$ZipUrl  = "https://github.com/QuangHung/ag-engineer/archive/refs/heads/main.zip"
+)
 
-# Default Repository Configuration
-$repoUrl = "https://github.com/QuangHung/ag-engineer.git" # Replace with your actual GitHub repo URL
-$zipUrl  = "https://github.com/QuangHung/ag-engineer/archive/refs/heads/main.zip"
+$ErrorActionPreference = "Stop"
 
 Write-Host "==================================================================" -ForegroundColor Cyan
 Write-Host "   Antigravity Engineer Suite - Remote 1-Click Downloader & Installer" -ForegroundColor Cyan
@@ -26,8 +27,8 @@ $downloadedSuccessfully = $false
 # Strategy A: Use Git Clone if git is installed
 if (Get-Command git -ErrorAction SilentlyContinue) {
     try {
-        Write-Host "     + Cloning repository using Git..." -ForegroundColor Gray
-        git clone --depth 1 $repoUrl $tempDir 2>&1 | Out-Null
+        Write-Host "     + Attempting Git clone from: $RepoUrl" -ForegroundColor Gray
+        $null = git clone --depth 1 $RepoUrl $tempDir 2>&1
         if (Test-Path (Join-Path $tempDir "install.ps1")) {
             $downloadedSuccessfully = $true
         }
@@ -39,9 +40,9 @@ if (Get-Command git -ErrorAction SilentlyContinue) {
 # Strategy B: Download ZIP archive if Git failed or is not installed
 if (-not $downloadedSuccessfully) {
     try {
-        Write-Host "     + Downloading ZIP archive from GitHub..." -ForegroundColor Gray
+        Write-Host "     + Downloading ZIP archive from: $ZipUrl" -ForegroundColor Gray
         $zipFile = Join-Path $env:TEMP "ag-engineer.zip"
-        Invoke-WebRequest -Uri $zipUrl -OutFile $zipFile -UseBasicParsing
+        Invoke-WebRequest -Uri $ZipUrl -OutFile $zipFile -UseBasicParsing -ErrorAction Stop
         
         Write-Host "     + Extracting archive..." -ForegroundColor Gray
         Expand-Archive -Path $zipFile -DestinationPath $tempDir -Force
@@ -54,8 +55,8 @@ if (-not $downloadedSuccessfully) {
         }
         $downloadedSuccessfully = $true
     } catch {
-        Write-Host "     [ERROR] Failed to download package archive." -ForegroundColor Red
-        Write-Host "     Details: $_" -ForegroundColor Red
+        Write-Host "     [NOTE] Repository URL is not reachable yet." -ForegroundColor Yellow
+        Write-Host "     Make sure to push your repository to GitHub at: $RepoUrl" -ForegroundColor Gray
         return
     }
 }
