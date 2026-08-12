@@ -9,10 +9,8 @@
 Run this single command in **PowerShell** to automatically download the kit and install all 70+ skills & plugins into Antigravity:
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/ag-engineer/main/setup.ps1 | iex
+irm https://raw.githubusercontent.com/hygef-v4/ag-engineer/main/setup.ps1 | iex
 ```
-
-*(Replace `YOUR_USERNAME` with your GitHub username once published).*
 
 ---
 

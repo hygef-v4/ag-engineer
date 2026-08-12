@@ -2,12 +2,12 @@
 # Antigravity Engineer Suite - Remote One-Click Installer (Download & Install)
 # ==============================================================================
 # Usage:
-#   irm https://raw.githubusercontent.com/<YOUR_USERNAME>/ag-engineer/main/setup.ps1 | iex
+#   irm https://raw.githubusercontent.com/hygef-v4/ag-engineer/main/setup.ps1 | iex
 # ==============================================================================
 
 param (
-    [string]$RepoUrl = "https://github.com/QuangHung/ag-engineer.git",
-    [string]$ZipUrl  = "https://github.com/QuangHung/ag-engineer/archive/refs/heads/main.zip"
+    [string]$RepoUrl = "https://github.com/hygef-v4/ag-engineer.git",
+    [string]$ZipUrl  = "https://github.com/hygef-v4/ag-engineer/archive/refs/heads/main.zip"
 )
 
 $ErrorActionPreference = "Stop"
