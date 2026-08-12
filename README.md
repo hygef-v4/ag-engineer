@@ -4,6 +4,18 @@
 
 ---
 
+## ⚡ 1-Click Remote Installation
+
+Run this single command in **PowerShell** to automatically download the kit and install all 70+ skills & plugins into Antigravity:
+
+```powershell
+irm https://raw.githubusercontent.com/YOUR_USERNAME/ag-engineer/main/setup.ps1 | iex
+```
+
+*(Replace `YOUR_USERNAME` with your GitHub username once published).*
+
+---
+
 ## 🌟 Core Capabilities
 
 The suite brings a specialized ecosystem of engineering skills categorized by domain:
@@ -20,24 +32,16 @@ The suite brings a specialized ecosystem of engineering skills categorized by do
 
 ---
 
-## 📥 Installation
+## 📥 Local Installation
 
-### Method 1: Automatic PowerShell Installer (Recommended)
-
-Open **PowerShell** and run the local installation script directly inside the repository:
+If you have cloned the repository locally:
 
 ```powershell
 .\install.ps1
 ```
 
-Or run the remote one-liner installation script:
-
-```powershell
-powershell -ExecutionPolicy Bypass -Command "iwr -useb https://raw.githubusercontent.com/YOUR_USERNAME/ag-engineer/main/install.ps1 | iex"
-```
-
 > **Installation Path:**  
-> The script automatically installs plugins and skills into your global Antigravity configuration path:  
+> The installer automatically copies all plugins and skills into your global Antigravity configuration directory:  
 > `%USERPROFILE%\.gemini\config\plugins\` & `%USERPROFILE%\.gemini\config\skills\`
 
 ---
@@ -67,7 +71,8 @@ You can directly trigger any skill or workflow using `/` commands or `@` mention
 ```
 ag-engineer/
 ├── README.md                          # Documentation and user guide
-├── install.ps1                        # Automated PowerShell installer for Windows
+├── setup.ps1                          # Remote 1-Click downloader & installer script
+├── install.ps1                        # Local PowerShell installer script
 ├── .gitignore                         # Git ignore configuration
 ├── plugins/
 │   └── antigravity-engineer/          # Core plugin suite (70+ Skills, Subagents, Rules)
@@ -75,7 +80,7 @@ ag-engineer/
 │       ├── AGENTS.md
 │       ├── agents/
 │       └── skills/
-└── skills/                            # Standalone standalone skills
+└── skills/                            # Standalone skills
     ├── graphify/
     ├── threejs-animation/
     ├── threejs-fundamentals/
