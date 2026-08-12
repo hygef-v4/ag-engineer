@@ -1,81 +1,81 @@
 # 🚀 Antigravity Engineer Suite & Plugin Ecosystem
 
-> Bộ **Plugin & Skill Suite nâng cao (70+ Supercharged Skills & Subagents)** dành cho **Antigravity AI Agent**. Tự động hóa từ quy trình Lập kế hoạch, Code, Debug, Review, Security Scan, UI/UX Design cho đến Deploy ứng dụng.
+> A **Supercharged Plugin & Skill Suite (70+ Advanced Skills & Subagents)** built for **Antigravity AI Agent**. Automate architecture planning, coding, debugging, code reviewing, security scanning, UI/UX design, and cross-platform deployment.
 
 ---
 
-## 🌟 Chức năng Nổi bật (Core Capabilities)
+## 🌟 Core Capabilities
 
-Bộ Plugin mang đến hệ sinh thái kỹ năng chuyên sâu được chia theo từng nhóm lĩnh vực kỹ thuật:
+The suite brings a specialized ecosystem of engineering skills categorized by domain:
 
-| Phân loại | Kỹ năng tiêu biểu (Skills) | Mô tả công dụng |
+| Category | Key Skills | Description |
 | :--- | :--- | :--- |
-| **🛠️ Core Engineering** | `ag-fix`, `ag-cook`, `ag-plan`, `ag-worktree`, `ag-ship`, `ag-vibe` | Quy trình Lập kế hoạch kiến trúc, Fix lỗi thông minh, quản lý Git Worktree cách ly và Ship PR tự động. |
-| **🔒 Security & Audit** | `ag-security-scan`, `ag-security`, `ag-code-review`, `ag-cti-expert` | Quét lỗ hổng OWASP, lộ hardcoded secrets, rà soát code quality và phân tích an ninh mạng. |
-| **🎨 UI/UX & Frontend** | `ag-ui-ux-pro-max`, `ag-frontend-design`, `ag-ui-styling`, `ag-stitch` | Thiết kế giao diện đỉnh cao theo chuẩn UI/UX Pro Max, hỗ trợ React, Next.js, Flutter, Tailwind, shadcn/ui. |
-| **📊 Diagramming & Analysis** | `ag-tech-graph`, `ag-excalidraw`, `ag-mermaidjs-v11`, `graphify-windows` | Tự động tạo sơ đồ kiến trúc SVG/PNG, vẽ Excalidraw, Mermaid.js v11 và xây dựng Knowledge Graph cho codebase. |
-| **⚡ Backend & DevOps** | `ag-backend-development`, `ag-databases`, `ag-devops`, `ag-deploy` | Xây dựng REST/GraphQL APIs, thiết kế DB (PostgreSQL/MongoDB), Docker/K8s và tự động Deploy đa nền tảng. |
-| **🤖 AI & Multimodal** | `ag-ai-multimodal`, `ag-ai-artist`, `ag-google-adk-python`, `ag-mcp-builder` | Phân tích Vision/Audio/Video, tạo ảnh AI, xây dựng AI Agent chuẩn Google ADK và phát triển MCP Server. |
-| **🎮 3D Web & Shaders** | `threejs-*` (10 skills), `ag-threejs`, `ag-shader` | Xây dựng trải nghiệm 3D WebGL với Three.js (Animation, PBR Materials, Post-processing) & GLSL Shaders. |
+| **🛠️ Core Engineering** | `ag-fix`, `ag-cook`, `ag-plan`, `ag-worktree`, `ag-ship`, `ag-vibe` | Architectural planning workflows, intelligent debugging, isolated Git Worktree management, and automated PR shipping. |
+| **🔒 Security & Audit** | `ag-security-scan`, `ag-security`, `ag-code-review`, `ag-cti-expert` | OWASP vulnerability scans, hardcoded secrets detection, rigorous code quality audits, and threat intelligence. |
+| **🎨 UI/UX & Frontend** | `ag-ui-ux-pro-max`, `ag-frontend-design`, `ag-ui-styling`, `ag-stitch` | Premium UI design following UI/UX Pro Max standards for React, Next.js, Flutter, Tailwind CSS, and shadcn/ui. |
+| **📊 Diagramming & Analysis** | `ag-tech-graph`, `ag-excalidraw`, `ag-mermaidjs-v11`, `graphify-windows` | Automated technical SVG/PNG diagrams, live Excalidraw canvases, Mermaid.js v11 charts, and codebase knowledge graphs. |
+| **⚡ Backend & DevOps** | `ag-backend-development`, `ag-databases`, `ag-devops`, `ag-deploy` | REST/GraphQL/gRPC APIs, database schema design (PostgreSQL/MongoDB), Docker/K8s, and auto-detection deployment. |
+| **🤖 AI & Multimodal** | `ag-ai-multimodal`, `ag-ai-artist`, `ag-google-adk-python`, `ag-mcp-builder` | Vision/Audio/Video analysis, AI image generation, Google ADK AI agents, and Model Context Protocol (MCP) server development. |
+| **🎮 3D Web & Shaders** | `threejs-*` (10 skills), `ag-threejs`, `ag-shader` | 3D WebGL experiences with Three.js (Animations, PBR Materials, Post-processing) & GLSL Fragment Shaders. |
 
 ---
 
-## 📥 Hướng dẫn Cài đặt (Installation)
+## 📥 Installation
 
-### Cách 1: Chạy Script PowerShell cài đặt tự động (Khuyên dùng)
+### Method 1: Automatic PowerShell Installer (Recommended)
 
-Mở **PowerShell** và chạy lệnh cài đặt trực tiếp từ thư mục dự án:
+Open **PowerShell** and run the local installation script directly inside the repository:
 
 ```powershell
 .\install.ps1
 ```
 
-Hoặc chạy lệnh 1-liner từ xa (One-Liner Installation):
+Or run the remote one-liner installation script:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -Command "iwr -useb https://raw.githubusercontent.com/YOUR_USERNAME/ag-engineer/main/install.ps1 | iex"
 ```
 
-> **Cấu trúc sau khi cài đặt:**
-> Script sẽ tự động sao chép các Plugin & Skill vào thư mục toàn cục của Antigravity tại:
+> **Installation Path:**  
+> The script automatically installs plugins and skills into your global Antigravity configuration path:  
 > `%USERPROFILE%\.gemini\config\plugins\` & `%USERPROFILE%\.gemini\config\skills\`
 
 ---
 
-## ⚡ Cơ chế Sử dụng (How to Use)
+## ⚡ Execution Modes
 
-Antigravity hỗ trợ **2 cơ chế thực thi linh hoạt**:
+Antigravity supports **2 flexible execution modes**:
 
-### 1. Smart Auto-Trigger (Tự động nhận diện qua Prompt)
-Bạn chỉ cần giao tiếp bằng tiếng Việt hoặc tiếng Anh thông thường. AI sẽ **tự động phân tích ý định** và gọi đúng Skill tương ứng:
+### 1. Smart Auto-Trigger (Semantic Prompt Detection)
+Describe your task in natural language. The AI agent **automatically analyzes your intent** and activates the relevant skill:
 
-* *"Quét bảo mật toàn bộ repo xem có bị lộ secret không"* $\rightarrow$ Tự kích hoạt `ag-security-scan`
-* *"Tự động vẽ sơ đồ kiến trúc dữ liệu cho dự án"* $\rightarrow$ Tự kích hoạt `ag-tech-graph`
-* *"Review giúp tôi commit vừa tạo"* $\rightarrow$ Tự kích hoạt `ag-code-review`
-* *"Sửa giúp tôi giao diện màn hình này cho đẹp hơn"* $\rightarrow$ Tự kích hoạt `ag-ui-ux-pro-max`
+* *"Scan my repository for security vulnerabilities and hardcoded secrets"* $\rightarrow$ Triggers `ag-security-scan`
+* *"Generate a data flow architecture diagram for this project"* $\rightarrow$ Triggers `ag-tech-graph`
+* *"Review my latest commit for bugs and code quality issues"* $\rightarrow$ Triggers `ag-code-review`
+* *"Enhance the visual aesthetics and accessibility of this component"* $\rightarrow$ Triggers `ag-ui-ux-pro-max`
 
-### 2. Explicit Trigger (Kích hoạt chủ động)
-Bạn có thể gõ trực tiếp tên lệnh `/` hoặc đề cập skill trong ô chat:
-* `/ag-fix` - Khởi chạy quy trình debug & sửa lỗi có hệ thống.
-* `/ag-plan` - Khởi tạo bản thiết kế kiến trúc chi tiết trước khi code.
-* `/ag-deploy` - Đẩy ứng dụng lên server/cloud hosting.
+### 2. Explicit Trigger (Direct Slash Commands)
+You can directly trigger any skill or workflow using `/` commands or `@` mentions:
+* `/ag-fix` - Start a systematic root-cause debugging workflow.
+* `/ag-plan` - Create a detailed architecture implementation plan before writing code.
+* `/ag-deploy` - Ship and deploy the application to your hosting platform.
 
 ---
 
-## 📂 Cấu trúc Repository
+## 📂 Repository Structure
 
 ```
 ag-engineer/
-├── README.md                          # Tài liệu hướng dẫn & giới thiệu
-├── install.ps1                        # Script tự động cài đặt cho Windows (PowerShell)
-├── .gitignore                         # Config bỏ qua file rác OS & logs
+├── README.md                          # Documentation and user guide
+├── install.ps1                        # Automated PowerShell installer for Windows
+├── .gitignore                         # Git ignore configuration
 ├── plugins/
-│   └── antigravity-engineer/          # Bộ Plugin chính (70+ Skills, Subagents, Rules)
+│   └── antigravity-engineer/          # Core plugin suite (70+ Skills, Subagents, Rules)
 │       ├── plugin.json
 │       ├── AGENTS.md
 │       ├── agents/
 │       └── skills/
-└── skills/                            # Các Standalone Skills độc lập
+└── skills/                            # Standalone standalone skills
     ├── graphify/
     ├── threejs-animation/
     ├── threejs-fundamentals/
@@ -85,18 +85,18 @@ ag-engineer/
 
 ---
 
-## 🤝 Đóng góp & Phát triển
+## 🤝 Contributing & Creating Custom Skills
 
-Nếu bạn muốn tạo thêm skill mới cho Antigravity:
-1. Đặt skill trong thư mục `skills/<tên-skill>/`
-2. Đảm bảo file `SKILL.md` có đầy đủ thông tin frontmatter:
+To add a new skill to the suite:
+1. Place your skill in `skills/<your-skill-name>/`
+2. Ensure `SKILL.md` contains valid YAML frontmatter:
    ```yaml
    ---
-   name: tên-skill-của-bạn
-   description: "Mô tả ngắn gọn công dụng và khi nào AI nên dùng..."
+   name: your-skill-name
+   description: "Concise explanation of what the skill does and when to use it..."
    ---
    ```
-3. Chạy lại `.\install.ps1` để nạp skill mới vào Antigravity.
+3. Re-run `.\install.ps1` to load your new skill into Antigravity.
 
 ---
 
